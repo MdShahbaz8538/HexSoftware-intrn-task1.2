@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskOS | Md Shahbaz Alam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="user-profile">
+                <div class="avatar">SA</div>
+                <div class="user-info">
+                    <p class="name">Md Shahbaz Alam</p>
+                    <p class="role"> @ Admin</p>
+                </div>
+            </div>
+            <nav class="side-nav">
+                <button class="nav-item active" data-filter="all">All Tasks</button>
+                <button class="nav-item" data-filter="pending">Pending</button>
+                <button class="nav-item" data-filter="completed">Completed</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="clearCompleted" class="btn-text">Clear Completed</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div class="greeting">
+                    <h1 id="filterTitle">All Tasks</h1>
+                    <p id="dateDisplay"></p>
+                </div>
+                <div class="stats-pill">
+                    <span id="pendingCount">0</span> tasks pending
+                </div>
+            </header>
+
+            <div class="task-input-container">
+                <input type="text" id="taskInput" placeholder="Define a new objective..." autocomplete="off">
+                <button id="addBtn">Create Task</button>
+            </div>
+
+            <div class="task-board">
+                <ul id="taskList" class="task-list">
+                    </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
